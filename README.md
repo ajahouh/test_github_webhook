@@ -1,5 +1,7 @@
 # invoice-service
 
-Computes invoice totals.
+Computes invoice line and invoice totals, including tax.
 
-Run `npm test`.
+## Development
+
+Run `npm test` before pushing.
