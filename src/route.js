@@ -1,6 +1,7 @@
 function route(alert) {
-  if (alert.priority === 'high') return 'pager';
   if (alert.channel === 'sms') return 'sms';
+  if (alert.priority === 'high') return 'pager';
+  if (alert.fallback === 'sms') return 'sms';
   return 'email';
 }
 function deliver(target) {
